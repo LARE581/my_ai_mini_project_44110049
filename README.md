@@ -71,7 +71,7 @@ The advisor tests use mocked Groq responses; no live Groq request was made. The 
 
 ## Live App & Deployment
 
-**Streamlit Community Cloud URL:** `https://<your-app-name>.streamlit.app` *(placeholder — add the deployed URL here)*.
+**Streamlit Community Cloud URL:** `https://myaiminiproject44110049-bgssepffdrcvzlwcmsqhdd.streamlit.app/` *(placeholder — add the deployed URL here)*.
 
 ### Run locally
 
