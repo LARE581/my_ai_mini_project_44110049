@@ -18,7 +18,7 @@ _PROMPT_DIR = Path(__file__).resolve().parents[1] / "prompts"
 _ROW_COLUMNS = ("date", "house_id", "kwh_used", "ac_hours", "occupants", "avg_temp_c")
 _MAX_SAMPLE_ROWS = 8
 _MAX_EXTRA_DAILY_REDUCTION_KWH = 1000.0
-_DEFAULT_MODEL = "llama-3.3-70b-versatile"
+_DEFAULT_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 
 
 def _load_api_key() -> str | None:
